@@ -1,0 +1,24 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# renv
+renv/library/
+renv/python/
+renv/staging/
+renv/local/
+renv/sandbox/
+
+# Datos crudos (no versionamos el CSV de Kaggle por tamano/licencia)
+data/raw/*.csv
+data/*.rds
+
+# Outputs pesados o generados (se regeneran al correr los scripts)
+outputs/*.rds
+
+# Sistema
+.DS_Store
+Thumbs.db

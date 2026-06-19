@@ -1,0 +1,11 @@
+Package: churnprobcompare
+Type: Project
+Title: Comparacion de modelos de clasificacion para prediccion de churn
+Version: 0.1.0
+Author: Ricardo Jara Valencia
+Description: Proyecto de ciencia de datos que compara regresion logistica,
+    Random Forest y XGBoost para predecir abandono de clientes (churn),
+    con enfasis en la calidad de las probabilidades predichas
+    (calibracion y Brier score), no solo en accuracy.
+License: MIT
+Encoding: UTF-8
